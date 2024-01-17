@@ -1,4 +1,4 @@
-# **EPI distortion correction using a GRE B<sub>0</sub> field map.**
+# **EPI distortion correction using a GRE B<sub>0</sub> field map**
 
 ## **1. Introduction**
 
