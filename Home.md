@@ -24,7 +24,7 @@ The first step would be to acquire required data with the Siemens _gre_field_map
 
 ## **5. in vivo example**
 
-The required data were acquired using the EPI pulse sequence from a healthy female volunteer on Siemens 3T Prisma scanner with the spatial resolution of 2.5 * 2.5 * 3 mm3, FOV = 210 * 210 mm2, matrix size = 64 * 64, rBW = 2230 Hz/Px, and echo spacing of 0.51ms. 
+The data were acquired on the Siemens 3T Prisma scanner from a healthy female volunteer using the EPI pulse sequence with the spatial resolution of 2.5 * 2.5 * 3 mm3, FOV = 210 * 210 mm2, matrix size = 64 * 64, rBW = 2230 Hz/Px, and echo spacing of 0.51ms. 
 
 5.1. GRE B<sub>0</sub> field map:
 
