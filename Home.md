@@ -24,6 +24,10 @@ The first step would be to acquire required data with the Siemens _gre_field_map
 
 ## **5. in vivo example**
 
+The required data were acquired using the EPI pulse sequence with the spatial resolution of 2.5 * 2.5 * 3 mm3, FOV = 210 * 210 mm2, matrix size = 64 * 64, rBW = 2230 Hz/Px, and echo spacing of 0.51ms. 
+
+Sample in vivo axial brain slices from a healthy female volunteer acquired on a Siemens 3T Prisma, as well as, the corresponding distortion corrected slices are presented for demonstration:
+
 ***
 
 ## **6. References**
