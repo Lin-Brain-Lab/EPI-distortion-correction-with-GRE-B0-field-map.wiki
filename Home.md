@@ -7,7 +7,7 @@
 
 
 ## **2. GRE B<sub>0</sub> field map preparation**
-The first step would be to acquire the required data with the Siemens _gre_field_mapping_ pulse sequence, and then prepare the B<sub>0</sub> field map using the available FSL tools. For a comprehensive description of the pipeline, as well as, the required protocol, please refer to https://github.com/Lin-Brain-Lab/GRE-B0-field-mapping-for-Siemens-3T-Prisma-scanner/wiki .
+The first step would be to acquire some data with the Siemens _gre_field_mapping_ pulse sequence, and then prepare the B<sub>0</sub> field map using the available FSL tools. For a comprehensive description of the pipeline, as well as, the required protocol, please refer to https://github.com/Lin-Brain-Lab/GRE-B0-field-mapping-for-Siemens-3T-Prisma-scanner/wiki .
 
 
 ***
