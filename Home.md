@@ -7,9 +7,26 @@
 
 
 ## **2. GRE B<sub>0</sub> field map preparation**
-Please refer to https://github.com/Lin-Brain-Lab/GRE-B0-field-mapping-for-Siemens-3T-Prisma-scanner/wiki
+The first step would be to acquire required data with the Siemens _gre_field_mapping_ pulse sequence, then and prepare the B<sub>0</sub> field map using available FSL tools. For a comprehensive pipeline description, please refer to https://github.com/Lin-Brain-Lab/GRE-B0-field-mapping-for-Siemens-3T-Prisma-scanner/wiki .
 
 
 ***
 
 ## **3. Structural preparation**
+
+
+***
+
+## **4. BBR registration**
+
+
+***
+
+## **5. in vivo example**
+
+***
+
+## **6. References**
+
+1. https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FUGUE/Guide
+2. https://www.fmrib.ox.ac.uk/primers/intro_primer/ExBox19/IntroBox19.html
