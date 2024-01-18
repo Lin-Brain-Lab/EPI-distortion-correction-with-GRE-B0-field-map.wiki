@@ -7,7 +7,7 @@ On this page we explain how to use a gradient echo B<sub>0</sub> field map to pe
 
 
 ## **2. GRE B<sub>0</sub> field map preparation**
-For the EPI distortion correction using a GRE field map, the first step is to acquire some data with the Siemens _gre_field_mapping_ pulse sequence, and then prepare the B<sub>0</sub> field map using the available FSL tools. For a comprehensive description of the pipeline, as well as, the required protocol, please check out [here](https://github.com/Lin-Brain-Lab/GRE-B0-field-mapping-for-Siemens-3T-Prisma-scanner/wiki).
+For the EPI distortion correction using a GRE field map, the first step is to acquire the required data with the Siemens _gre_field_mapping_ pulse sequence for the B<sub>0</sub> field map calculation using the available FSL tools. To do so, and for a comprehensive description of the process, please check out [here](https://github.com/Lin-Brain-Lab/GRE-B0-field-mapping-for-Siemens-3T-Prisma-scanner/wiki).
 
 ***
 
