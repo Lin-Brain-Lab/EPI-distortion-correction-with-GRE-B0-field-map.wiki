@@ -12,11 +12,19 @@ The first step would be to acquire some data with the Siemens _gre_field_mapping
 ***
 
 ## **3. Structural preparation**
+
+We need to brain extra and segment T<sub>1</sub> weighted structural image:
+
 **Step 1:** Brain extract the T<sub>1</sub> weighted structural image by typing _bet_gui_ in the command line:
 
 <img width="424" alt="image" src="https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-GRE-B0-field-map/assets/152513951/f51b2b84-ad5b-4f80-bda7-c2394c955f3d">
 
-The result of the brain extraction can be inspected using FSLeyes by comparing the input and output images from FSL Bet.
+The result of the brain extraction can be assessed through FSLeyes by comparing the input and output images from FSL Bet.
+
+**Step 2:**
+We also need to segment the brain extracted T<sub>1</sub> weighted image as it will be required by BBR registration in order to identify the desired boundaries (i.e. white matter boundaries). This can be done through the command below:
+
+    fast -B -I 10 -l 10 T1_brain.nii.gz
 
 ***
 
