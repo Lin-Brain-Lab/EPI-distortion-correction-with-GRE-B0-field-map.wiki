@@ -31,7 +31,7 @@ This will create several outputs in the PATH directory, of which the most import
 
 Load this, along the _T1_brain.nii.gz_ to FSLeyes to assess the performance:
 
-<img width="1347" alt="image" src="https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-GRE-B0-field-map/assets/152513951/51bc729b-e8bf-470d-be47-aaf31a187c15">
+<img width="1338" alt="image" src="https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-GRE-B0-field-map/assets/152513951/d7407043-ba2f-4881-8cf0-618d2f23e111">
  
 ***
 
