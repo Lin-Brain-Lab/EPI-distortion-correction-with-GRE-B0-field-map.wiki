@@ -33,6 +33,12 @@ Load this, along the _T1_brain.nii.gz_ to FSLeyes to assess the performance:
 
 <img width="1338" alt="image" src="https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-GRE-B0-field-map/assets/152513951/d7407043-ba2f-4881-8cf0-618d2f23e111">
  
+**Step 3:** From the white matter PVE, we make a binary segmentation, which will be used to identify the boundary points:
+
+    fslmaths PATH/T1_brain_pve_2.nii.gz -thr 0.5 -bin PATH/T1_wmseg.nii.gz
+
+Where _-thr 0.5_ indicates that we want all voxels with more than 50% partial volume as part of the binary mask.
+
 ***
 
 ## **4. BBR registration**
