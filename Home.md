@@ -1,7 +1,7 @@
 # **EPI distortion correction using a GRE B<sub>0</sub> field map**
 
 ## **1. Introduction**
-We will explain here how to use gradient-echo field maps to perform distortion correction and registration of fMRI and structural images.
+On this page we explain how to use the gradient-echo field maps to perform distortion correction and registration of fMRI and structural images.
 
 ***
 
