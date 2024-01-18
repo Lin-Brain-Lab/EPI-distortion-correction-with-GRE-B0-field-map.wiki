@@ -55,7 +55,7 @@ Place all the required data (as listed in the command line below) in the FSl dir
 They main outputs of interest can be viewed using FSLeyes:
 
 1. _func2struct_negy.nii.gz:_ the functional image resampled into structural space, and distortion corrected
-1. _func2struct_negy_fast_wmedge.nii.gz:_ binary image representing the white matter boundaries from the T<sub>1</sub> weighted structural image
+1. _func2struct_negy_fast_wmedge.nii.gz:_ binary image representing the white matter boundaries from the T<sub>1</sub> weighted structural image, which is very useful for viewing and assessing registration quality (normally shown in red on top of transformed functional image)
 
 ![screenshot2](https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-GRE-B0-field-map/assets/152513951/3f655760-8c58-4ba5-81b4-4d881f2d3bd5)
 ![screenshot1](https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-GRE-B0-field-map/assets/152513951/166248db-6eb9-4114-bbd1-1bd82b6218e9)
