@@ -57,16 +57,14 @@ They main outputs of interest can be viewed using FSLeyes:
 1. _func2struct_negy.nii.gz:_ the functional image resampled into structural space, and distortion corrected
 1. _func2struct_negy_fast_wmedge.nii.gz:_ binary image representing the white matter boundaries from the T<sub>1</sub> weighted structural image
 
-***
-
-## **5. in vivo example**
-
-The EPI data were acquired on the Siemens 3T Prisma scanner from a healthy female volunteer using the EPI pulse sequence with the spatial resolution of 2.5 * 2.5 * 3 mm3, FOV = 210 * 210 mm2, matrix size = 64 * 64, rBW = 2230 Hz/Px, and echo spacing of 0.51ms. 
-
+![screenshot2](https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-GRE-B0-field-map/assets/152513951/3f655760-8c58-4ba5-81b4-4d881f2d3bd5)
+![screenshot1](https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-GRE-B0-field-map/assets/152513951/166248db-6eb9-4114-bbd1-1bd82b6218e9)
+![screenshot4](https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-GRE-B0-field-map/assets/152513951/a2714112-8347-4333-acd0-012cab5acc89)
+![screenshot3](https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-GRE-B0-field-map/assets/152513951/5faf85ed-cdab-46bf-b724-7d078ef2f93f)
 
 ***
 
-## **6. References**
+## **5. References**
 
 1. https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FUGUE/Guide
 2. https://www.fmrib.ox.ac.uk/primers/intro_primer/ExBox19/IntroBox19.html
