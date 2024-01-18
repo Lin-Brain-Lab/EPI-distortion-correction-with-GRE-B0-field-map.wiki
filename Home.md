@@ -42,17 +42,17 @@ Where _-thr 0.5_ indicates that we want all voxels with more than 50% partial vo
 ***
 
 ## **4. BBR registration**
-Now that the field map and the structural image are processed, we can apply the BBR registration of the fMRI (EPI) to the structural, using the field map information from 2 to correct for geometric distortion.
+Now that the field map and the structural image are processed, we can apply the BBR registration of the fMRI (EPI) to the structural, using the field map information from section 2 to correct for geometric distortion.
 
-Two EPI parameters are needed:
+Two EPI parameters are needed here:
 1. Effective echo spacing: in our case 0.51ms
-1. Phase encoding direction: PE blip down (AP or -y), or PE blip up (PA or y)
+1. Phase encoding direction: blip down (i.e. AP or -y), or blip up (i.e. PA or y)
 
-Place all the required data (as listed the command line below) in FSl directory, and run:
+Place all the required data (as listed in the command line below) in FSl directory, and run:
 
     epi_reg --echospacing=0.00051 --wmseg=T1_wmseg.nii.gz --fmap=FieldMap.nii.gz --fmapmag=Mag_e2.nii.gz --fmapmagbrain=Mag_e2_brain.nii.gz --pedir=-y  --epi=blip_down.nii.gz --t1=T1.nii.gz --t1brain=T1_brain.nii.gz --out=func2struct_negy
 
-They main outputs are listed below which can be viewed using FSLeyes:
+They main outputs can be viewed using FSLeyes:
 
 1. _func2struct_negy.nii.gz:_ the functional image resampled into structural space
 1. _func2struct_negy_fast_wmedge.nii.gz:_ binary image representing the white matter boundaries from the T<sub>1</sub> weighted structural image
