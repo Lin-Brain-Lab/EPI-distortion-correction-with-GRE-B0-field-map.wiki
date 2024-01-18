@@ -16,7 +16,7 @@ The first step would be to acquire some data with the Siemens _gre_field_mapping
 
 <img width="424" alt="image" src="https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-GRE-B0-field-map/assets/152513951/f51b2b84-ad5b-4f80-bda7-c2394c955f3d">
 
-The result of the brain extraction can be inspected using FSLeyes by comparing the input and output from FSL Bet.
+The result of the brain extraction can be inspected using FSLeyes by comparing the input and output images from FSL Bet.
 
 ***
 
