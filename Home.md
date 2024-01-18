@@ -54,7 +54,7 @@ Place all the required data (as listed in the command line below) in the FSl dir
 
 They main outputs can be viewed using FSLeyes:
 
-1. _func2struct_negy.nii.gz:_ the functional image resampled into structural space
+1. _func2struct_negy.nii.gz:_ the functional image resampled into structural space, and distortion corrected
 1. _func2struct_negy_fast_wmedge.nii.gz:_ binary image representing the white matter boundaries from the T<sub>1</sub> weighted structural image
 
 ***
