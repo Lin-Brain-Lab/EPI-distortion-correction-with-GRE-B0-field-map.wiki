@@ -13,7 +13,7 @@ The first step would be to acquire some data with the Siemens _gre_field_mapping
 
 ## **3. Structural preparation**
 
-We need to brain extra and segment T<sub>1</sub> weighted structural image:
+We need to brain extract and segment T<sub>1</sub> weighted structural image:
 
 **Step 1:** Brain extract the T<sub>1</sub> weighted structural image by typing _bet_gui_ in the command line:
 
