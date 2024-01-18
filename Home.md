@@ -24,7 +24,7 @@ The result of the brain extraction can be assessed through FSLeyes by comparing 
 **Step 2:**
 We also need to segment the brain extracted T<sub>1</sub> weighted image as it will be required by BBR registration in order to identify the desired boundaries (i.e. white matter boundaries). This can be done through the command below:
 
-    fast -B -I 10 -l 10 T1_brain.nii.gz
+    fast -B -I 10 -l 10 PATH/T1_brain.nii.gz
 
 ***
 
