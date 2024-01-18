@@ -1,13 +1,13 @@
 # **EPI distortion correction using a GRE B<sub>0</sub> field map**
 
 ## **1. Introduction**
-On this page we explain how to use a gradient echo field map to perform distortion correction and registration of fMRI and structural images.
+On this page we explain how to use a gradient echo B<sub>0</sub> field map to perform distortion correction and registration of fMRI and structural images.
 
 ***
 
 
 ## **2. GRE B<sub>0</sub> field map preparation**
-For the EPI distortion correction using a GRE B<sub>0</sub> field map, the first step would be to acquire some data with the Siemens _gre_field_mapping_ pulse sequence, and then prepare the B<sub>0</sub> field map using the available FSL tools. For a comprehensive description of the pipeline, as well as, the required protocol, please check out [here](https://github.com/Lin-Brain-Lab/GRE-B0-field-mapping-for-Siemens-3T-Prisma-scanner/wiki).
+For the EPI distortion correction using a GRE field map, the first step would be to acquire some data with the Siemens _gre_field_mapping_ pulse sequence, and then prepare the B<sub>0</sub> field map using the available FSL tools. For a comprehensive description of the pipeline, as well as, the required protocol, please check out [here](https://github.com/Lin-Brain-Lab/GRE-B0-field-mapping-for-Siemens-3T-Prisma-scanner/wiki).
 
 ***
 
