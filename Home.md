@@ -13,7 +13,7 @@ For the EPI distortion correction using a GRE B<sub>0</sub> field map, the first
 
 ## **3. Structural preparation**
 
-We need to brain extract and segment T<sub>1</sub> weighted structural image:
+T<sub>1</sub> weighted structural image needs to be brain extracted and segmented:
 
 **Step 1:** Brain extract the T<sub>1</sub> weighted structural image by typing _bet_gui_ in the command line:
 
