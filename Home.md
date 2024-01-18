@@ -37,7 +37,7 @@ Load this, along the _T1_brain.nii.gz_ to FSLeyes to assess the performance:
 
     fslmaths PATH/T1_brain_pve_2.nii.gz -thr 0.5 -bin PATH/T1_wmseg.nii.gz
 
-Where _-thr 0.5_ indicates that we want all voxels with more than 50% partial volume as part of the binary mask.
+Where _-thr 0.5_ indicates that we want all voxels with more than 50% partial volume as part of the binary mask. This can be used later on to assess the quality of the distortion correction.
 
 ***
 
