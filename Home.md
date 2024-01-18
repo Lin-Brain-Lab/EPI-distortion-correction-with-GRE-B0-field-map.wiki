@@ -29,7 +29,7 @@ Segment the brain extracted T<sub>1</sub> weighted image as it is needed by the 
 
 This will create several outputs in the PATH directory, of which the most important one for our purpose is the white matter partial volume estimate: _T1_brain_pve_2.nii.gz_. 
 
-Load this, along the _T1_brain.nii.gz_ to FSLeyes to assess the performance:
+Load this, along with the _T1_brain.nii.gz_ to FSLeyes to assess the performance:
 
 <img width="1338" alt="image" src="https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-GRE-B0-field-map/assets/152513951/d7407043-ba2f-4881-8cf0-618d2f23e111">
  
