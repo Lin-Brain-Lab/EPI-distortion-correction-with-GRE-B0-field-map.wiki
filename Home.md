@@ -60,10 +60,12 @@ Place all the required data (as listed in the command line below) in the FSl dir
 
     epi_reg --echospacing=0.00051 --wmseg=T1_wmseg.nii.gz --fmap=FieldMap.nii.gz --fmapmag=Mag_e2.nii.gz --fmapmagbrain=Mag_e2_brain.nii.gz --pedir=-y  --epi=blip_down.nii.gz --t1=T1.nii.gz --t1brain=T1_brain.nii.gz --out=func2struct_negy
 
-They main outputs of interest are _func2struct_negy.nii.gz_ and _func2struct_negy_fast_wmedge.nii.gz_ which can be viewed using FSLeyes:
+They main outputs of interest are:
 
 1. _func2struct_negy.nii.gz:_ the functional image resampled into structural space, and distortion corrected
 1. _func2struct_negy_fast_wmedge.nii.gz:_ binary image representing the white matter boundaries from the T<sub>1</sub> weighted structural image, which is very useful for viewing and assessing registration quality (normally shown in red on top of transformed functional image)
+
+FSLeyes can be then used to visualize the results:
 
 ![screenshot2](https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-GRE-B0-field-map/assets/152513951/3f655760-8c58-4ba5-81b4-4d881f2d3bd5)
 ![screenshot1](https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-GRE-B0-field-map/assets/152513951/166248db-6eb9-4114-bbd1-1bd82b6218e9)
