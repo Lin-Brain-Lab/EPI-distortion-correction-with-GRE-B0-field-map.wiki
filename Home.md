@@ -7,7 +7,7 @@ What we need include:
 
 1. Original (non-brain-extracted) T<sub>1</sub> weighted image: _T1.nii.gz_
 1. A single 3D volume from a functional EPI acquisition: _blip_down.nii.gz_
-1. A field map acquisition (phase and magnitude): _FieldMap.nii.gz_, _Mag_e2.nii.gz_
+1. A field map acquisition (phase and magnitude): _FieldMap.nii.gz_ and _Mag_e2.nii.gz_
 
 ***
 
