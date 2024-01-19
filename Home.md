@@ -70,7 +70,17 @@ They main outputs of interest can be viewed using FSLeyes:
 
 ***
 
-## **5. References**
+## **5. Input data**
+
+1. [Mag_e1.nii.gz](https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-GRE-B0-field-map/files/13982739/Mag_e1.nii.gz)
+1. [Mag_e2.nii.gz](https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-GRE-B0-field-map/files/13982700/Mag_e2.nii.gz)
+1. [ph.nii.gz](https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-GRE-B0-field-map/files/13982743/ph.nii.gz)
+1. [blip_down.nii.gz](https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-GRE-B0-field-map/files/13982702/blip_down.nii.gz)
+1. [T1.nii.gz](https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-GRE-B0-field-map/files/13982711/T1.nii.gz)
+
+***
+
+## **6. References**
 
 1. https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FUGUE/Guide
 2. https://www.fmrib.ox.ac.uk/primers/intro_primer/ExBox19/IntroBox19.html
