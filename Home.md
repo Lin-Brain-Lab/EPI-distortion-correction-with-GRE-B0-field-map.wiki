@@ -47,7 +47,7 @@ Where _-thr 0.5_ indicates that all voxels with more than 50% partial volume are
 
 ***
 
-## **4. BBR registration**
+## **4. Boundary-based (BBR) registration**
 Now that the field map and the structural image are processed, we can apply the BBR registration of the fMRI (EPI) to the structural, using the field map information from section 2 to correct for geometric distortion.
 
 Two EPI parameters are needed here:
