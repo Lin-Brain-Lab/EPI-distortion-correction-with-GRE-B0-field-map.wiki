@@ -29,7 +29,7 @@ The collected T<sub>1</sub> weighted structural image also needs to be prepared:
 The quality of the brain extraction can be assessed by loading _T1.nii.gz_ and _T1_brain.nii.gz_ to FSLeyes or any other viewer.
 
 **Step 2:**
-Segment the brain extracted T<sub>1</sub> weighted image as it is needed by the BBR registration in order to identify the desired boundaries (i.e. white matter boundaries):
+Segment the brain extracted T<sub>1</sub> weighted image as it will be needed later by the boundary-based registration in order to identify the desired boundaries (i.e. white matter boundaries):
 
     fast -B -I 10 -l 10 PATH/T1_brain.nii.gz
 
