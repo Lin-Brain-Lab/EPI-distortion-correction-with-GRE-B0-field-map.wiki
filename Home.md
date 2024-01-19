@@ -82,6 +82,6 @@ They main outputs of interest can be viewed using FSLeyes:
 
 ## **6. References**
 
-1. 1. https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FUGUE/Guide
-1. 2. https://www.fmrib.ox.ac.uk/primers/intro_primer/ExBox19/IntroBox19.html
-1. https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FLIRT_BBR
+1. https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FUGUE/Guide
+2. https://www.fmrib.ox.ac.uk/primers/intro_primer/ExBox19/IntroBox19.html
+3. https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FLIRT_BBR
