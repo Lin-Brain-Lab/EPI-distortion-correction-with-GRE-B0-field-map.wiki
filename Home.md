@@ -3,7 +3,7 @@
 ## **1. Introduction**
 The aim of this page is to demonstrate how to use a gradient echo B<sub>0</sub> field map to perform distortion correction and registration of fMRI and structural images.
 
-The dataset required include:
+The required dataset include:
 
 1. Original (non-brain-extracted) T<sub>1</sub> weighted image: _T1.nii.gz_
 1. A single 3D volume from a functional EPI acquisition: _blip_down.nii.gz_
