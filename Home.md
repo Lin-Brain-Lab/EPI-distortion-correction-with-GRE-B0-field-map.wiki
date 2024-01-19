@@ -48,6 +48,8 @@ Where _-thr 0.5_ indicates that all voxels with more than 50% partial volume are
 ***
 
 ## **4. Boundary-based (BBR) registration**
+Results obtained using BBR are usually substantially better than alternative methods and this is now the strongly recommended way to register EPI and structural images. Viewing the transformed EPI with an overlay of the white-matter boundaries is a very good way to assess the accuracy of the registration.
+
 Now that the field map and the structural image are processed, we can apply the BBR registration of the fMRI (EPI) to the structural, using the field map information from section 2 to correct for geometric distortion.
 
 Two EPI parameters are needed here:
