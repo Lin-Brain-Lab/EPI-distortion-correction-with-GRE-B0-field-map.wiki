@@ -37,8 +37,10 @@ This will create several outputs in the PATH directory, of which the most import
 
 Load this, along with the _T1_brain.nii.gz_ into FSLeyes to assess the performance:
 
-<img width="1338" alt="image" src="https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-GRE-B0-field-map/assets/152513951/d7407043-ba2f-4881-8cf0-618d2f23e111">
- 
+![screenshot](https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-GRE-B0-field-map/assets/152513951/82596baf-835f-4f99-a2d6-aab3e5e2dd9a)
+
+
+
 **Step 3:** Make a binary segmentation from the white matter partial volume estimate _T1_brain_pve_2.nii.gz_ from step 2:
 
     fslmaths PATH/T1_brain_pve_2.nii.gz -thr 0.5 -bin PATH/T1_wmseg.nii.gz
