@@ -41,7 +41,7 @@ Load this, along with the _T1_brain.nii.gz_ into FSLeyes to assess the performan
 
 
 
-**Step 3:** Make a binary segmentation from the white matter partial volume estimate _T1_brain_pve_2.nii.gz_ from step 2:
+**Step 3:** Make a binary segmentation from the white matter partial volume estimate _T1_brain_pve_2.nii.gz_ from step 2, which will be used to identify the boundary points:
 
     fslmaths PATH/T1_brain_pve_2.nii.gz -thr 0.5 -bin PATH/T1_wmseg.nii.gz
 
