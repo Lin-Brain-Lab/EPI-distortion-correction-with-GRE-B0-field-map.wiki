@@ -35,7 +35,7 @@ Segment the brain extracted T<sub>1</sub> weighted image as it will be needed la
 
 This will create several outputs in the PATH directory, of which the most important one for our purpose is the white matter partial volume estimate: _T1_brain_pve_2.nii.gz_. 
 
-Load this, along with the _T1_brain.nii.gz_ to FSLeyes to assess the performance:
+Load this, along with the _T1_brain.nii.gz_ into FSLeyes to assess the performance:
 
 <img width="1338" alt="image" src="https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-GRE-B0-field-map/assets/152513951/d7407043-ba2f-4881-8cf0-618d2f23e111">
  
@@ -65,7 +65,7 @@ They main outputs of interest are:
 1. _func2struct_negy.nii.gz:_ the functional image resampled into structural space, and distortion corrected
 1. _func2struct_negy_fast_wmedge.nii.gz:_ binary image representing the white matter boundaries from the T<sub>1</sub> weighted structural image, which is very useful for viewing and assessing registration quality (normally shown in red on top of transformed functional image)
 
-FSLeyes or any other viewer can then be used to visualize the results:
+FSLeyes or any other viewer can then be used to visualize the results. To do so, load the two main outputs _func2struct_negy.nii.gz_ and the _func2struct_negy_fast_wmedge.nii.gz_ into a viewer like FSLeyes, and give the latter a Red colourmap, and put it on top of the overlay list. 
 
 ![screenshot2](https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-GRE-B0-field-map/assets/152513951/3f655760-8c58-4ba5-81b4-4d881f2d3bd5)
 ![screenshot1](https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-GRE-B0-field-map/assets/152513951/166248db-6eb9-4114-bbd1-1bd82b6218e9)
