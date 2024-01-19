@@ -87,3 +87,4 @@ They main outputs of interest are _func2struct_negy.nii.gz_ and _func2struct_neg
 1. https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FUGUE/Guide
 2. https://www.fmrib.ox.ac.uk/primers/intro_primer/ExBox19/IntroBox19.html
 3. https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FLIRT_BBR
+4. https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FLIRT/UserGuide#epi_reg
