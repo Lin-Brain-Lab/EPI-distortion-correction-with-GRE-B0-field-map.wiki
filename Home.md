@@ -69,7 +69,17 @@ The main outputs of interest are (for the negy version as an example):
 1. _func2struct_negy.nii.gz_: the functional image resampled into structural space, and distortion corrected
 1. _func2struct_negy_fast_wmedge.nii.gz_: binary image representing the white matter boundaries from the T<sub>1</sub> weighted structural image, which is very useful for viewing and assessing registration quality (normally shown in red on top of transformed functional image)
 
-To assess the results, load the two main outputs _func2struct_negy.nii.gz_ and the _func2struct_negy_fast_wmedge.nii.gz_ into FSLeyes or any other viewer, give the latter a Red colormap, and put it on top of the overlay list: 
+To assess the results, load the two main outputs _func2struct_negy.nii.gz_ and the _func2struct_negy_fast_wmedge.nii.gz_ into FSLeyes or any other viewer, give the latter a Red colormap, and put it on top of the overlay list.
+
+
+***
+
+## **5. In vivo example**
+
+The required EPI data were acquired on a Siemens 3T Prisma from a healthy female voluntee with the spatial resolution of 2.5 * 2.5 * 3 mm<sup>3</sup>, FOV = 210 * 210 mm<sup>2</sup>, matrix size = 64 * 64, rBW = 2230 Hz/Px, and echo spacing of 0.51ms. 
+For T<sub>1</sub> weighted structural image, a high resolution MPRAGE protocol was employed.
+
+Sample in vivo axial brain slices registered to the structural image, (left) distortion corrected, and (right) uncorrected:
 
 <img width="899" alt="image" src="https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-GRE-B0-field-map/assets/152513951/b1de2b2a-b9b8-45b9-857f-10a2881122a0">
 
@@ -79,22 +89,22 @@ To assess the results, load the two main outputs _func2struct_negy.nii.gz_ and t
 
 ***
 
-## **5. Input data**
+## **6. Input data**
 
-### **5.1. B<sub>0</sub> field map data:**
+### **6.1. B<sub>0</sub> field map data:**
 1. [Mag_e1.nii.gz](https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-GRE-B0-field-map/files/13982739/Mag_e1.nii.gz)
 1. [Mag_e2.nii.gz](https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-GRE-B0-field-map/files/13982700/Mag_e2.nii.gz)
 1. [ph.nii.gz](https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-GRE-B0-field-map/files/13982743/ph.nii.gz)
 
-### **5.2. fMRI data:**
+### **6.2. fMRI data:**
 1. [blip_down.nii.gz](https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-GRE-B0-field-map/files/13982702/blip_down.nii.gz)
 
-### **5.3. Structural data:**
+### **6.3. Structural data:**
 1. [T1.nii.gz](https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-GRE-B0-field-map/files/13982711/T1.nii.gz)
 
 ***
 
-## **6. References**
+## **7. References**
 
 1. https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FUGUE/Guide
 2. https://www.fmrib.ox.ac.uk/primers/intro_primer/ExBox19/IntroBox19.html
