@@ -61,13 +61,13 @@ Place all the required data in the FSl directory, and run:
 
 for an EPI data collected with a blip up phase encoding direction, run:
 
-    epi_reg --echospacing=0.00051 --wmseg=T1_wmseg.nii.gz --fmap=FieldMap.nii.gz --fmapmag=Mag_e2.nii.gz --fmapmagbrain=Mag_e2_brain.nii.gz --pedir=y  --epi=blip_up.nii.gz --t1=T1.nii.gz --t1brain=T1_brain.nii.gz --out=func2struct_negy
+    epi_reg --echospacing=0.00051 --wmseg=T1_wmseg.nii.gz --fmap=FieldMap.nii.gz --fmapmag=Mag_e2.nii.gz --fmapmagbrain=Mag_e2_brain.nii.gz --pedir=y  --epi=blip_up.nii.gz --t1=T1.nii.gz --t1brain=T1_brain.nii.gz --out=func2struct_posy
 
 
 The main outputs of interest are:
 
-1. _func2struct_negy.nii.gz:_ the functional image resampled into structural space, and distortion corrected
-1. _func2struct_negy_fast_wmedge.nii.gz:_ binary image representing the white matter boundaries from the T<sub>1</sub> weighted structural image, which is very useful for viewing and assessing registration quality (normally shown in red on top of transformed functional image)
+1. _func2struct_negy.nii.gz_ (or _func2struct_posy.nii.gz_): the functional image resampled into structural space, and distortion corrected
+1. _func2struct_negy_fast_wmedge.nii.gz_ (or _func2struct_posy_fast_wmedge.nii.gz_): binary image representing the white matter boundaries from the T<sub>1</sub> weighted structural image, which is very useful for viewing and assessing registration quality (normally shown in red on top of transformed functional image)
 
 FSLeyes or any other viewer can then be used to visualize the results. To do so, load the two main outputs _func2struct_negy.nii.gz_ and the _func2struct_negy_fast_wmedge.nii.gz_ into a viewer like FSLeyes, and give the latter a Red colourmap, and put it on top of the overlay list: 
 
