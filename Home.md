@@ -69,10 +69,8 @@ They main outputs of interest are:
 
 FSLeyes or any other viewer can then be used to visualize the results. To do so, load the two main outputs _func2struct_negy.nii.gz_ and the _func2struct_negy_fast_wmedge.nii.gz_ into a viewer like FSLeyes, and give the latter a Red colourmap, and put it on top of the overlay list. 
 
-![screenshot2](https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-GRE-B0-field-map/assets/152513951/3f655760-8c58-4ba5-81b4-4d881f2d3bd5)
-![screenshot1](https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-GRE-B0-field-map/assets/152513951/166248db-6eb9-4114-bbd1-1bd82b6218e9)
-![screenshot4](https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-GRE-B0-field-map/assets/152513951/a2714112-8347-4333-acd0-012cab5acc89)
-![screenshot3](https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-GRE-B0-field-map/assets/152513951/5faf85ed-cdab-46bf-b724-7d078ef2f93f)
+<img width="889" alt="image" src="https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-GRE-B0-field-map/assets/152513951/cd65c0f8-79f2-4a3d-8f91-3ee0e2b1c65a">
+
 
 ***
 
