@@ -25,9 +25,6 @@ The collected T<sub>1</sub> weighted structural image needs to be prepared:
 
 <img width="424" alt="image" src="https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-GRE-B0-field-map/assets/152513951/f51b2b84-ad5b-4f80-bda7-c2394c955f3d">
 
-
-The quality of the brain extraction can be assessed by loading _T1.nii.gz_ and _T1_brain.nii.gz_ to FSLeyes or any other viewer.
-
 **Step 2:**
 Segment the brain extracted T<sub>1</sub> weighted image as it will be needed later by the boundary-based registration in order to identify the desired boundaries (i.e. white matter boundaries):
 
