@@ -76,10 +76,15 @@ FSLeyes or any other viewer can then be used to visualize the results. To do so,
 
 ## **5. Input data**
 
+### **5.1. B<sub>0</sub> field map data:**
 1. [Mag_e1.nii.gz](https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-GRE-B0-field-map/files/13982739/Mag_e1.nii.gz)
 1. [Mag_e2.nii.gz](https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-GRE-B0-field-map/files/13982700/Mag_e2.nii.gz)
 1. [ph.nii.gz](https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-GRE-B0-field-map/files/13982743/ph.nii.gz)
+
+### **5.2. fMRI data:**
 1. [blip_down.nii.gz](https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-GRE-B0-field-map/files/13982702/blip_down.nii.gz)
+
+### **5.3. Structural data:**
 1. [T1.nii.gz](https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-GRE-B0-field-map/files/13982711/T1.nii.gz)
 
 ***
