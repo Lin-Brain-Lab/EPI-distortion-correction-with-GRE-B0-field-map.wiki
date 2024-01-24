@@ -77,7 +77,7 @@ To assess the results, load the two main outputs _func2struct_negy.nii.gz_ and t
 ## **5. In vivo example**
 
 The required EPI data were acquired on a Siemens 3T Prisma from a healthy female voluntee with the spatial resolution of 2.5 * 2.5 * 3 mm<sup>3</sup>, FOV = 210 * 210 mm<sup>2</sup>, matrix size = 64 * 64, rBW = 2230 Hz/Px, and echo spacing of 0.51ms. 
-For T<sub>1</sub> weighted structural image, a high resolution MPRAGE protocol was employed.
+For T<sub>1</sub> weighted structural image, a high resolution MPRAGE protocol was employed. B<sub>0</sub> field map acquisition was performed as explained in [here](https://github.com/Lin-Brain-Lab/GRE-B0-field-mapping-for-Siemens-3T-Prisma-scanner/wiki).
 
 Sample in vivo axial brain slices registered to the structural image, (left) distortion corrected, and (right) uncorrected:
 
