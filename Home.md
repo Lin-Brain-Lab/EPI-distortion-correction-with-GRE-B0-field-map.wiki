@@ -59,6 +59,11 @@ Place all the required data in the FSl directory, and run:
 
     epi_reg --echospacing=0.00051 --wmseg=T1_wmseg.nii.gz --fmap=FieldMap.nii.gz --fmapmag=Mag_e2.nii.gz --fmapmagbrain=Mag_e2_brain.nii.gz --pedir=-y  --epi=blip_down.nii.gz --t1=T1.nii.gz --t1brain=T1_brain.nii.gz --out=func2struct_negy
 
+for an EPI data collected with a blip up phase encoding direction, run:
+
+    epi_reg --echospacing=0.00051 --wmseg=T1_wmseg.nii.gz --fmap=FieldMap.nii.gz --fmapmag=Mag_e2.nii.gz --fmapmagbrain=Mag_e2_brain.nii.gz --pedir=y  --epi=blip_up.nii.gz --t1=T1.nii.gz --t1brain=T1_brain.nii.gz --out=func2struct_negy
+
+
 The main outputs of interest are:
 
 1. _func2struct_negy.nii.gz:_ the functional image resampled into structural space, and distortion corrected
