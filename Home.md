@@ -96,6 +96,7 @@ Sample axial brain slices registered to the structural image, (left) distortion 
 
 ### **6.2. fMRI data:**
 1. [blip_down.nii.gz](https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-GRE-B0-field-map/files/13982702/blip_down.nii.gz)
+1. [blip_up.nii.gz](https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-GRE-B0-field-map/files/14043005/blip_up.nii.gz)
 
 ### **6.3. Structural data:**
 1. [T1.nii.gz](https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-GRE-B0-field-map/files/13982711/T1.nii.gz)
