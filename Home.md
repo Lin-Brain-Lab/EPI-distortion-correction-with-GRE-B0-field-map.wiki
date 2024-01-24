@@ -71,15 +71,13 @@ The main outputs of interest are (for the negy version as an example):
 
 To assess the results, load the two main outputs _func2struct_negy.nii.gz_ and the _func2struct_negy_fast_wmedge.nii.gz_ into FSLeyes or any other viewer, give the latter a Red colormap, and put it on top of the overlay list.
 
-
 ***
 
 ## **5. In vivo example**
 
-The required EPI data were acquired on a Siemens 3T Prisma from a healthy female voluntee with the spatial resolution of 2.5 * 2.5 * 3 mm<sup>3</sup>, FOV = 210 * 210 mm<sup>2</sup>, matrix size = 64 * 64, rBW = 2230 Hz/Px, and echo spacing of 0.51ms. 
-For T<sub>1</sub> weighted structural image, a high resolution MPRAGE protocol was employed. B<sub>0</sub> field map acquisition was performed as explained in [here](https://github.com/Lin-Brain-Lab/GRE-B0-field-mapping-for-Siemens-3T-Prisma-scanner/wiki).
+The resting-state EPI data were acquired on a Siemens 3T Prisma scanner from a healthy female volunteer with the spatial resolution of 2.5 * 2.5 * 3 mm<sup>3</sup>, FOV = 210 * 210 mm<sup>2</sup>, matrix size = 64 * 64, rBW = 2230 Hz/Px, and echo spacing of 0.51ms, with both blip down and blip up phase encoding directions. T<sub>1</sub> weighted structural image was collected using a high resolution MPRAGE protocol. The B<sub>0</sub> field map acquisition was performed as explained [here](https://github.com/Lin-Brain-Lab/GRE-B0-field-mapping-for-Siemens-3T-Prisma-scanner/wiki).
 
-Sample in vivo axial brain slices registered to the structural image, (left) distortion corrected, and (right) uncorrected:
+Sample axial brain slices registered to the structural image, (left) distortion corrected, and (right) uncorrected:
 
 <img width="899" alt="image" src="https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-GRE-B0-field-map/assets/152513951/b1de2b2a-b9b8-45b9-857f-10a2881122a0">
 
