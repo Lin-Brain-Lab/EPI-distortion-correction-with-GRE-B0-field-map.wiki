@@ -71,6 +71,7 @@ FSLeyes or any other viewer can then be used to visualize the results. To do so,
 
 <img width="899" alt="image" src="https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-GRE-B0-field-map/assets/152513951/b1de2b2a-b9b8-45b9-857f-10a2881122a0">
 
+<img width="896" alt="image" src="https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-GRE-B0-field-map/assets/152513951/34c1515e-4c38-453a-b389-a72fb732b930">
 
 
 ***
