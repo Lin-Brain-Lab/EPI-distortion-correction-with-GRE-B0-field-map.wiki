@@ -55,11 +55,11 @@ Two EPI parameters are needed here:
 1. Effective echo spacing: in our case 0.51ms
 1. Phase encoding direction: blip down (i.e. AP or -y), or blip up (i.e. PA or y)
 
-Having all the required data in the FSl directory, and for the EPI data collected with a blip down phase encoding direction, run:
+Having all the required data in the FSl directory, for the EPI data collected with a blip down phase encoding scheme, run:
 
     epi_reg --echospacing=0.00051 --wmseg=T1_wmseg.nii.gz --fmap=FieldMap.nii.gz --fmapmag=Mag_e2.nii.gz --fmapmagbrain=Mag_e2_brain.nii.gz --pedir=-y  --epi=blip_down.nii.gz --t1=T1.nii.gz --t1brain=T1_brain.nii.gz --out=func2struct_negy
 
-For the EPI data collected with a blip up phase encoding direction, run:
+and for the EPI data collected with a blip up phase encoding scheme, run:
 
     epi_reg --echospacing=0.00051 --wmseg=T1_wmseg.nii.gz --fmap=FieldMap.nii.gz --fmapmag=Mag_e2.nii.gz --fmapmagbrain=Mag_e2_brain.nii.gz --pedir=y  --epi=blip_up.nii.gz --t1=T1.nii.gz --t1brain=T1_brain.nii.gz --out=func2struct_posy
 
