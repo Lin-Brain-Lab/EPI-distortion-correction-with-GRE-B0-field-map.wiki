@@ -69,7 +69,7 @@ The main outputs of interest are (for the negy version as an example):
 1. _func2struct_negy.nii.gz_: the functional image resampled into structural space, and distortion corrected
 1. _func2struct_negy_fast_wmedge.nii.gz_: binary image representing the white matter boundaries from the T<sub>1</sub> weighted structural image, which is very useful for viewing and assessing registration quality (normally shown in red on top of transformed functional image)
 
-FSLeyes or any other viewer can then be used to visualize the results. To do so, load the two main outputs _func2struct_negy.nii.gz_ and the _func2struct_negy_fast_wmedge.nii.gz_ into a viewer like FSLeyes, and give the latter a Red colourmap, and put it on top of the overlay list: 
+To assess the results, load the two main outputs _func2struct_negy.nii.gz_ and the _func2struct_negy_fast_wmedge.nii.gz_ into FSLeyes or any other viewer, give the latter a Red colormap, and put it on top of the overlay list: 
 
 <img width="899" alt="image" src="https://github.com/Lin-Brain-Lab/EPI-distortion-correction-with-GRE-B0-field-map/assets/152513951/b1de2b2a-b9b8-45b9-857f-10a2881122a0">
 
